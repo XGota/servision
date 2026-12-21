@@ -1,0 +1,6 @@
+{
+  "name": "servision-demo-data",
+  "private": true,
+  "type": "module",
+  "description": "Demo-data generator for a local Servision backend. Not a workspace; no dependencies."
+}
